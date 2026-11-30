@@ -1,9 +1,15 @@
 ---
 draft: true
-title: Démographie de la petite enfance
+title: Quel avenir pour la petite enfance ?
+description: Rédaction en cours (25.11). Menée avec la ville de Nice, cette étude a établit un diagnostic de l'accueil des enfants de 0 à 3 ans, dans un contexte démographique exceptionnel, entre naissances en chute et vieillissement de population.
 image: enfance.webp
 ---
 
-## En cours de rédaction (25.11.2026), n'hésitez pas à consulter les autres projets!
+# Un contexte démographique en mutation!
 
-*Cette étude menée avec la ville de Nice a sollicité les services de l'Etat Civil, de l'Agence d'urbanisme azureenne, et de la Direction de la famille de Nice. Les données sont sensibles (RGPD +) et les résultats présentés ici seront [exclusivement]{.underline} issus de données publiques (Insee, Etat civil et traitements associés).*
+*Certaines données sensibles ne sont pas représentées, les résultats présentés sont [exclusivement]{.underline} issus de données publiques (Insee, Etat civil et traitements associés).*
+
+![Naissances/décès à Nice de 2008 à 2024](nais_deces_2026.webp)
+
+Nice connaît comme d'autres communes française une chute de sa natalité. Si 10 500 enfants agés de moins de 3 ans sont recensés en 2021, la venu de nouveaux-nés sur ces dernières années est marqué par une baisse de 20%. 4500 naissances en 2019 contre 3611 en 2024. Ce constat est toutefois contrasté au regard de la population totale qui croît par son solde migratoire. 
+
