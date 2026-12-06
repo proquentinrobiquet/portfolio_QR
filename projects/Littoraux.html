@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.9.36">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -43,14 +40,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f418161beb48e0141c760e455f12af2c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-8b348f4b4b74a528bf910da1e8c5139e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-e8964db687007ca8dd88d9d9ce58e3ef.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -293,7 +290,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#et-laménagement-dans-tout-ça" id="toc-et-laménagement-dans-tout-ça" class="nav-link" data-scroll-target="#et-laménagement-dans-tout-ça">Et l’aménagement dans tout ça ?</a></li>
   </ul></li>
   <li><a href="#en-conclusion-la-mer-monte-vraiment" id="toc-en-conclusion-la-mer-monte-vraiment" class="nav-link" data-scroll-target="#en-conclusion-la-mer-monte-vraiment">En conclusion : la mer monte, vraiment ?</a></li>
-  <li><a href="#données-outils-et-transparence" id="toc-données-outils-et-transparence" class="nav-link" data-scroll-target="#données-outils-et-transparence">Données, outils et transparence</a></li>
+  <li><a href="#précisions-sur-les-données" id="toc-précisions-sur-les-données" class="nav-link" data-scroll-target="#précisions-sur-les-données">Précisions sur les données</a></li>
   </ul>
 </nav>
     </div>
@@ -902,21 +899,20 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Les deux communes qui reculent le plus dans l’indicateur 2010-2020, <strong>Port-Saint-Louis-du-Rhône</strong> et <strong>Saintes-Maries-de-la-Mer</strong>, ne figurent pas dans cette liste. À l’inverse, les six communes listées présentent des évolutions moyennes non perceptibles sur la même période.</p>
+<p>Les deux communes qui reculent le plus dans l’indicateur 2010-2020 sont <strong>Port-Saint-Louis-du-Rhône</strong> et <strong>Saintes-Maries-de-la-Mer</strong>, mais ne figurent pas dans cette liste-décrêt. À l’inverse, les six communes listées présentent des évolutions moyennes moins perceptibles sur la même période.</p>
 </div>
 </div>
-<p>Ce décalage ne signifie pas qu’il y a une erreur. L’indicateur mesure <strong>le passé</strong> sur une période donnée, alors que les cartes locales portent sur <strong>des projections</strong> et sur des enjeux (bâti, activités, submersion marine) que la seule vitesse de recul ne résume pas. Reste à comprendre, au cas par cas, ce qui explique les choix de la liste.</p>
 </section>
 </section>
 <section id="en-conclusion-la-mer-monte-vraiment" class="level2">
 <h2 class="anchored" data-anchor-id="en-conclusion-la-mer-monte-vraiment">En conclusion : la mer monte, vraiment ?</h2>
-<p>À l’échelle de la Région SUD, la réponse est <strong>plutôt nuancée</strong> : le recul du trait de côte est réel mais très <strong>concentré</strong>, surtout dans le Delta du Rhône, alors que la majorité des communes littorales présente une évolution non perceptible sur la période étudiée. Une lecture communale permet d’en prendre conscience vite, mais ne remplace ni les données détaillées, ni l’expertise locale pour décider d’un aménagement.</p>
+<p>À l’échelle de la Région SUD, la réponse est <strong>nuancée</strong> : le recul du trait de côte est réel mais se <strong>concentre</strong> surtout dans le Delta du Rhône, alors que la majorité des communes littorales présente une évolution non perceptible sur la période étudiée. Etudes et expertises locales sont garantes des choix d’aménagements à réaliser sur le littoral.</p>
 </section>
-<section id="données-outils-et-transparence" class="level2">
-<h2 class="anchored" data-anchor-id="données-outils-et-transparence">Données, outils et transparence</h2>
+<section id="précisions-sur-les-données" class="level2">
+<h2 class="anchored" data-anchor-id="précisions-sur-les-données">Précisions sur les données</h2>
 <ul>
 <li><strong>Données</strong> : Indicateur national de l’érosion côtière – version 2026, CEREMA. <em>Source : Indicateur national de l’érosion côtière – Version 2026 – Cerema, 2026.</em></li>
-<li><strong>Outils</strong> : QGIS, Excel, Python (génération de l’Atlas), Quarto.</li>
+<li><strong>Outils</strong> : QGIS Atlas, Excel, Quarto &amp; python pour générer les vignettes.</li>
 </ul>
 
 
