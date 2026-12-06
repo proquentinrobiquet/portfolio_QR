@@ -101,16 +101,14 @@ Dans les Bouches-du-Rhône, le décret [2022-750 du 29 avril 2022](https://www.l
 ::: callout-important
 ## Un décalage à interroger
 
-Les deux communes qui reculent le plus dans l'indicateur 2010-2020, **Port-Saint-Louis-du-Rhône** et **Saintes-Maries-de-la-Mer**, ne figurent pas dans cette liste. À l'inverse, les six communes listées présentent des évolutions moyennes non perceptibles sur la même période.
+Les deux communes qui reculent le plus dans l'indicateur 2010-2020 sont **Port-Saint-Louis-du-Rhône** et **Saintes-Maries-de-la-Mer**, mais ne figurent pas dans cette liste-décrêt. À l'inverse, les six communes listées présentent des évolutions moyennes moins perceptibles sur la même période.
 :::
-
-Ce décalage ne signifie pas qu'il y a une erreur. L'indicateur mesure **le passé** sur une période donnée, alors que les cartes locales portent sur **des projections** et sur des enjeux (bâti, activités, submersion marine) que la seule vitesse de recul ne résume pas. Reste à comprendre, au cas par cas, ce qui explique les choix de la liste.
 
 ## En conclusion : la mer monte, vraiment ?
 
-À l'échelle de la Région SUD, la réponse est **plutôt nuancée** : le recul du trait de côte est réel mais très **concentré**, surtout dans le Delta du Rhône, alors que la majorité des communes littorales présente une évolution non perceptible sur la période étudiée. Une lecture communale permet d'en prendre conscience vite, mais ne remplace ni les données détaillées, ni l'expertise locale pour décider d'un aménagement.
+À l'échelle de la Région SUD, la réponse est **nuancée** : le recul du trait de côte est réel mais se **concentre** surtout dans le Delta du Rhône, alors que la majorité des communes littorales présente une évolution non perceptible sur la période étudiée. Etudes et expertises locales sont garantes des choix d'aménagements à réaliser sur le littoral.
 
-## Données, outils et transparence
+## Précisions sur les données
 
 - **Données** : Indicateur national de l'érosion côtière – version 2026, CEREMA. *Source : Indicateur national de l'érosion côtière – Version 2026 – Cerema, 2026.*
-- **Outils** : QGIS, Excel, Python (génération de l'Atlas), Quarto.
+- **Outils** : QGIS Atlas, Excel, Quarto & python pour générer les vignettes.

@@ -33,7 +33,7 @@ Bienvenue sur mon portfolio ! Jeune géomaticien avec un parcours en urbanisme, 
 
 ::: {.callout-tip}
 ## En une phrase
-Profil géographe passioné par la recherche de solutions liées aux problématiques territoriale grâce au traitement, analyse, et visualisation de données géographiques statistiques et réglementaires. 
+Ggéographe passionné par la recherche de solutions liées aux problématiques territoriales grâce au traitement, analyses, et visualisation de données géographiques statistiques et réglementaires. 
 :::
 
 ## Visualiser quelques exemples de projets
@@ -48,7 +48,7 @@ Autodidacte insatiable j'explore et m'autoforme avec passion à l'éventail des 
 
 - SIG : QGIS (Atlas, DataPlotly, OpenRouteService)
 - Applications SIG en ligne : LizMap, ArcGIS Online (Dashboard, Experience Builder), MVIEWER, Flourish, Umap (OpenStreetMap)
-- Communication CAO/DAO: Inkscape, Designcraft (cartographie), Word, PowerPoint, OneNote, syntaxe Markdown (rédaction)
+- Communication CAO/DAO: Inkscape (cartographie), Office: Word, PowerPoint, OneNote, Markdown (rédaction)
 - Analyse de données : Excel (Automatisations, Tableaux de bords), Python : Geopandas, matplotlib, folium (*en formation*)
 - Urbanisme réglementaire : Accompagnement aux modifications réglementaires (SRADDET, PLUi/PLU), analyse de projets de modifications (droit commun, simplifiée, Déclaration d'utilité publique & Mise en compatibilité)
 - Intelligence Artificielle : conception de plugins QGIS par IA, automatisations de veille simple, webscraping de données.

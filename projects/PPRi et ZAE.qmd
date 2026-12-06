@@ -95,25 +95,27 @@ couche_eae=gpd.read_file(fichier_EAE, layer="regionsud_eae_sfe_2024")
 Eae2024=couche_eae[["geometry","nom_ppal","nom_com","area_zae_ha_QR","voc_dom_cal","nb_etab","nb_emplois"]]
 #carte interactive/dynamique
 ZAE_PPri_folium= ZAE_PPri.to_crs(epsg=4326)
-#on sélectionne uniquement les couches ayant un risque (bleu ou rouge)
+#on sélectionne uniquement les couches ayant un risque (bleu OU rouge) mais on a un champ ZONE dans les AM, un champ CODEZONE dans le VAR
 ZAE_PPri_folium=ZAE_PPri_folium[
     (ZAE_PPri_folium["ZONE"].isin(["B","R"])) | 
                     (ZAE_PPri_folium["CODEZONE"].isin(["B1", "B2", "B4","R1","R2","R3","Alea exceptionnel"]))
-                    ]
+                    ]# | désigne "OR"
 
 
 Eae2024_folium=Eae2024.to_crs(epsg=4326)
 #CARTO DYNAMIQUE ---------
 #on prépare la carte vierge
 carte=folium.Map(location=[43.72866,7.18710], zoom_start=12
-,tiles="Esri WorldStreetMap")
+,tiles="Esri WorldStreetMap")#coordonnée prise vers Carros/La gaude
 
 #couche des zones d'activités de base
 c1=folium.GeoJson(Eae2024,name="Zone d'activité",
 style={"fillColor": "lightblack",
      "color":"lightgrey","weight":0.8,"fillOpacity":0.2},
-      tooltip=folium.GeoJsonTooltip(fields=["nom_ppal","nb_etab","nb_emplois","area_zae_ha_QR","voc_dom_cal"])
-     ).add_to(carte)
+      tooltip=folium.GeoJsonTooltip(
+            fields=["nom_ppal","nb_etab","nb_emplois","area_zae_ha_QR","voc_dom_cal"],
+            aliases=["Zone d'activité :","Nombre d'établissements :","Nombre d'emplois :","Aire de la zone d'activité (ha)","Activité dominante :"])
+     ).add_to(carte) #tooltip permet l'affichage d'une bulle avec des éléments via fields=["",""], et alias les renomme. 
 
 #couche intersection PPRi et ZAE
 #il faut catégoriser en rouge ou bleu les zonages de risque
@@ -137,7 +139,9 @@ def style_zonage(feature):
 c2=folium.GeoJson(
     ZAE_PPri_folium,
     name="Zones",
-    style_function=style_zonage, tooltip=folium.GeoJsonTooltip(fields=["nom_ppal","aire_ha_intersectee_ppris_QR","voc_dom_cal","nb_etab","nb_emplois"])
+    style_function=style_zonage, tooltip=folium.GeoJsonTooltip(
+            fields=["nom_ppal","aire_ha_intersectee_ppris_QR","voc_dom_cal","nb_etab","nb_emplois"],
+            aliases=["Zone d'activité :","Aire intersectée par un risque (ha)","Activité dominante :","Nombre d'établissements :","Nombre d'emplois :"])
 ).add_to(carte)
 
 folium.LayerControl().add_to(carte) #on ajoute le module d'affichage des couches
